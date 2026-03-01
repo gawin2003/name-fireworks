@@ -1,4 +1,4 @@
-const friends = ["소진🩷", "민주❤️", "영주❤️", "쁘락대장❤️", "손깐❤️"];
+const friends = ["소진🩷", "민주❤️", "영주❤️", "쁘락대장❤️", "손깐❤️", "채연❤️"];
 const family = ["엄마사랑해🩷", "아빠사랑해🩷", "언니❤️"]
 const partner = ["mundi🤍😛"]
 const params = new URLSearchParams(window.location.search);
