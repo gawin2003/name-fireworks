@@ -1,0 +1,51 @@
+<html>
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <style>
+        #guideText {
+            position: absolute;
+            bottom: 20px;
+            width: 100%;
+            text-align: center;
+            color: gray;
+        }
+
+        @keyframes popAndFade {
+            0% {
+                transform: scale(0);
+                opacity: 1;
+            }
+
+            50% {
+                transform: scale(1.5);
+                opacity: 1;
+            }
+
+            100% {
+                transform: scale(1) translateY(-150px);
+                opacity: 0;
+            }
+        }
+
+        .firework-text {
+            position: absolute;
+            font-size: 20px;
+            font-weight: bold;
+            color: gray;
+
+            animation: popAndFade 1s forwards;
+            font-family: "Jua", sans-serif;
+        }
+    </style>
+    <meta charset="UTF-8">
+</head>
+
+<body>
+    <div id="guideText"> click anywhere </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
